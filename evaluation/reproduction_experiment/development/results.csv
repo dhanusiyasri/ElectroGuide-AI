@@ -1,0 +1,4 @@
+Mode,Questions,Hits@5,Hit Rate@5 (%),Hit Rate@1 (%),MRR@5,Mean latency (s),Median latency (s),P95 latency (s)
+vector,15,14,93.33,53.33,0.6489,0.024,0.0245,0.0369
+hybrid,15,13,86.67,46.67,0.5989,0.0307,0.0288,0.0437
+advanced,15,14,93.33,46.67,0.6333,0.2294,0.2276,0.2607

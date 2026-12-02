@@ -1,0 +1,46 @@
+id,question,mode,expected_document,expected_pages,retrieved_pages,first_correct_rank,hit_at_5,hit_at_1,reciprocal_rank,latency_seconds
+1,"What distinguishes electrical power from energy, and what does one watt represent?",hybrid,dc,39,dc:39; dc:373; dc:36; semi:409; dc:67,1,1,1,1.0,0.03386329999193549
+1,"What distinguishes electrical power from energy, and what does one watt represent?",vector,dc,39,dc:36; dc:39; dc:373; dc:67; dc:373,2,1,0,0.5,0.022088699974119663
+1,"What distinguishes electrical power from energy, and what does one watt represent?",advanced,dc,39,dc:39; dc:373; dc:36; semi:409; dc:67,1,1,1,1.0,0.22693669999716803
+2,What does electrical resistance measure and what is its unit?,advanced,dc,47,dc:67; dc:48; dc:47; dc:269; dc:70,3,1,0,0.3333333333333333,0.24784629995701835
+2,What does electrical resistance measure and what is its unit?,hybrid,dc,47,dc:47; dc:48; dc:67; dc:373; dc:65,1,1,1,1.0,0.035243799968156964
+2,What does electrical resistance measure and what is its unit?,vector,dc,47,dc:67; dc:47; dc:47; dc:67; dc:48,2,1,0,0.5,0.017944800027180463
+3,What is the purpose of the third terminal on a potentiometer?,hybrid,dc,92,dc:92; dc:105; dc:96; semi:162; semi:186,1,1,1,1.0,0.035304299963172525
+3,What is the purpose of the third terminal on a potentiometer?,advanced,dc,92,dc:92; dc:94; dc:93; dc:96; semi:162,1,1,1,1.0,0.23197570000775158
+3,What is the purpose of the third terminal on a potentiometer?,vector,dc,92,dc:92; dc:93; dc:94; semi:162; dc:105,1,1,1,1.0,0.023240699956659228
+4,Why can superposition be used to find currents but not directly to find power?,hybrid,dc,177,dc:177; dc:203; dc:204; dc:178; dc:205,1,1,1,1.0,0.02843810000922531
+4,Why can superposition be used to find currents but not directly to find power?,advanced,dc,177,dc:177; dc:203; dc:204; dc:178; dc:170,1,1,1,1.0,0.20788249996257946
+4,Why can superposition be used to find currents but not directly to find power?,vector,dc,177,dc:177; dc:178; dc:178; dc:180; dc:203,1,1,1,1.0,0.023139299999456853
+5,How are the Norton equivalent current and resistance determined?,hybrid,dc,187,dc:187; dc:207; dc:206; dc:198; dc:118,1,1,1,1.0,0.021628799964673817
+5,How are the Norton equivalent current and resistance determined?,vector,dc,187,dc:187; dc:207; dc:187; dc:206; dc:198,1,1,1,1.0,0.020666500029619783
+5,How are the Norton equivalent current and resistance determined?,advanced,dc,187,dc:187; dc:207; dc:198; dc:206; dc:118,1,1,1,1.0,0.24987759999930859
+6,How does nodal analysis use current balance to determine node voltages?,vector,dc,215,dc:215; dc:216; dc:219; dc:253; dc:215,1,1,1,1.0,0.023203000018838793
+6,How does nodal analysis use current balance to determine node voltages?,hybrid,dc,215,dc:215; dc:253; dc:219; dc:216; dc:237,1,1,1,1.0,0.02791629999410361
+6,How does nodal analysis use current balance to determine node voltages?,advanced,dc,215,dc:215; dc:237; dc:219; dc:253; dc:217,1,1,1,1.0,0.20298060000641271
+7,"How are charge, voltage and capacitance related?",hybrid,dc,261,dc:261; dc:285; dc:270; dc:286; dc:262,1,1,1,1.0,0.03246620000572875
+7,"How are charge, voltage and capacitance related?",advanced,dc,261,dc:261; dc:285; dc:270; dc:286; dc:268,1,1,1,1.0,0.21037149999756366
+7,"How are charge, voltage and capacitance related?",vector,dc,261,dc:261; dc:285; dc:270; dc:260; dc:261,1,1,1,1.0,0.018263400008436292
+8,How does the right-hand rule determine magnetic field direction around a wire?,hybrid,dc,295,dc:295; semi:181; dc:326; dc:296; dc:330,1,1,1,1.0,0.034197900036815554
+8,How does the right-hand rule determine magnetic field direction around a wire?,advanced,dc,295,dc:295; dc:326; semi:181; dc:296; dc:330,1,1,1,1.0,0.2617432000115514
+8,How does the right-hand rule determine magnetic field direction around a wire?,vector,dc,295,dc:295; dc:295; semi:181; dc:326; dc:330,1,1,1,1.0,0.03356030001305044
+9,How does the second diode approximation differ from the ideal switch approximation?,hybrid,semi,39,semi:39; semi:43; semi:40; semi:42; semi:45,1,1,1,1.0,0.029690800001844764
+9,How does the second diode approximation differ from the ideal switch approximation?,advanced,semi,39,semi:39; semi:43; semi:40; semi:42; semi:45,1,1,1,1.0,0.2027387999696657
+9,How does the second diode approximation differ from the ideal switch approximation?,vector,semi,39,semi:39; semi:43; semi:40; semi:42; semi:45,1,1,1,1.0,0.022657300054561347
+10,Why might a clipper circuit be used to protect another circuit?,hybrid,semi,80,semi:81; semi:86; semi:80; semi:82; dc:11,3,1,0,0.3333333333333333,0.031481899961363524
+10,Why might a clipper circuit be used to protect another circuit?,vector,semi,80,semi:81; semi:86; semi:80; semi:81; semi:81,3,1,0,0.3333333333333333,0.024237999983597547
+10,Why might a clipper circuit be used to protect another circuit?,advanced,semi,80,semi:81; semi:86; semi:80; semi:63; semi:251,3,1,0,0.3333333333333333,0.22566230001393706
+11,How does a positive clamper shift an AC waveform?,vector,semi,83,semi:83; semi:84; semi:211; semi:86; semi:85,1,1,1,1.0,0.02935369999613613
+11,How does a positive clamper shift an AC waveform?,hybrid,semi,83,semi:83; semi:84; semi:86; semi:211; semi:89,1,1,1,1.0,0.03547820000676438
+11,How does a positive clamper shift an AC waveform?,advanced,semi,83,semi:83; semi:86; semi:211; semi:84; semi:89,1,1,1,1.0,0.23548339999979362
+12,What circuit elements are used in the simplified Ebers-Moll model?,advanced,semi,101,semi:101; semi:112; semi:102; semi:103; dc:155,1,1,1,1.0,0.26865949999773875
+12,What circuit elements are used in the simplified Ebers-Moll model?,hybrid,semi,101,semi:101; semi:102; semi:112; semi:103; dc:155,1,1,1,1.0,0.046174899965990335
+12,What circuit elements are used in the simplified Ebers-Moll model?,vector,semi,101,semi:101; semi:101; semi:102; semi:112; semi:103,1,1,1,1.0,0.022115500003565103
+13,Why can deliberately saturating a BJT reduce sensitivity to beta variations?,vector,semi,106,semi:106; semi:116; semi:282; semi:108; semi:109,1,1,1,1.0,0.025300199980847538
+13,Why can deliberately saturating a BJT reduce sensitivity to beta variations?,hybrid,semi,106,semi:106; semi:109; semi:107; semi:112; semi:108,1,1,1,1.0,0.02504350000526756
+13,Why can deliberately saturating a BJT reduce sensitivity to beta variations?,advanced,semi,106,semi:106; semi:116; semi:109; semi:112; semi:107,1,1,1,1.0,0.21606499998597428
+14,What are the gain and impedance characteristics of an emitter follower?,hybrid,semi,175,semi:175; semi:177; semi:250; semi:440; semi:167,1,1,1,1.0,0.03824139997595921
+14,What are the gain and impedance characteristics of an emitter follower?,advanced,semi,175,semi:175; semi:177; semi:250; semi:167; semi:439,1,1,1,1.0,0.2620552000007592
+14,What are the gain and impedance characteristics of an emitter follower?,vector,semi,175,semi:175; semi:177; semi:250; semi:167; semi:440,1,1,1,1.0,0.024485600006300956
+15,How do fins on a transistor heat sink improve heat dissipation?,vector,semi,220,semi:220; semi:224; semi:222; semi:220; semi:226,1,1,1,1.0,0.02560510003240779
+15,How do fins on a transistor heat sink improve heat dissipation?,hybrid,semi,220,semi:220; semi:222; semi:226; semi:224; semi:229,1,1,1,1.0,0.02989450003951788
+15,How do fins on a transistor heat sink improve heat dissipation?,advanced,semi,220,semi:220; semi:226; semi:222; semi:229; semi:217,1,1,1,1.0,0.20667990000220016

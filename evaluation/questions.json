@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "question": "How are voltage, current and resistance related by Ohm’s law?",
+    "document_id": "dc",
+    "expected_pages": [
+      78,
+      79
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What happens to total resistance when resistors are connected in series?",
+    "document_id": "dc",
+    "expected_pages": [
+      77
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What quantity is shared by all branches of a parallel circuit?",
+    "document_id": "dc",
+    "expected_pages": [
+      111
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How does Kirchhoff’s current law balance currents at a node?",
+    "document_id": "dc",
+    "expected_pages": [
+      115
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What does Kirchhoff’s voltage law say about a closed loop?",
+    "document_id": "dc",
+    "expected_pages": [
+      82
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How can a linear two-terminal DC network be replaced by a voltage source and resistance?",
+    "document_id": "dc",
+    "expected_pages": [
+      181
+    ]
+  },
+  {
+    "id": 7,
+    "question": "How is the RC charging time constant defined?",
+    "document_id": "dc",
+    "expected_pages": [
+      275
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What is the formula for capacitor voltage during ideal RC charging?",
+    "document_id": "dc",
+    "expected_pages": [
+      276
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How do inductance and resistance determine the RL time constant?",
+    "document_id": "dc",
+    "expected_pages": [
+      308
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How do donor and acceptor impurities create N-type and P-type semiconductor material?",
+    "document_id": "semi",
+    "expected_pages": [
+      24
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What happens to the depletion region and current under forward and reverse bias?",
+    "document_id": "semi",
+    "expected_pages": [
+      31,
+      32
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Why is a Zener diode operated in reverse breakdown?",
+    "document_id": "semi",
+    "expected_pages": [
+      47
+    ]
+  },
+  {
+    "id": 13,
+    "question": "How does a half-wave rectifier respond to positive and negative input half cycles?",
+    "document_id": "semi",
+    "expected_pages": [
+      64
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How does full-wave rectification make use of the negative half cycle?",
+    "document_id": "semi",
+    "expected_pages": [
+      72
+    ]
+  },
+  {
+    "id": 15,
+    "question": "What do the intercepts of a BJT DC load line represent?",
+    "document_id": "semi",
+    "expected_pages": [
+      105
+    ]
+  }
+]

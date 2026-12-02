@@ -1,0 +1,46 @@
+id,question,mode,expected_document,expected_pages,retrieved_pages,first_correct_rank,hit_at_5,hit_at_1,reciprocal_rank,latency_seconds
+1,"How are voltage, current and resistance related by Ohm’s law?",hybrid,dc,"78,79",dc:78; dc:83; dc:79; dc:117; dc:330,1,1,1,1.0,0.03040689998306334
+1,"How are voltage, current and resistance related by Ohm’s law?",vector,dc,"78,79",dc:78; dc:47; dc:79; dc:83; dc:330,1,1,1,1.0,0.016451000003144145
+1,"How are voltage, current and resistance related by Ohm’s law?",advanced,dc,"78,79",dc:47; dc:78; dc:83; dc:79; dc:127,2,1,0,0.5,0.2416211999952793
+2,What happens to total resistance when resistors are connected in series?,advanced,dc,77,dc:77; dc:140; dc:112; dc:143; dc:83,1,1,1,1.0,0.2633088000002317
+2,What happens to total resistance when resistors are connected in series?,hybrid,dc,77,dc:77; dc:140; dc:112; dc:141; dc:143,1,1,1,1.0,0.03175349999219179
+2,What happens to total resistance when resistors are connected in series?,vector,dc,77,dc:77; dc:140; dc:223; dc:140; dc:112,1,1,1,1.0,0.01572259998647496
+3,What quantity is shared by all branches of a parallel circuit?,hybrid,dc,111,dc:110; dc:118; dc:139; dc:143; dc:111,5,1,0,0.2,0.019143200013786554
+3,What quantity is shared by all branches of a parallel circuit?,advanced,dc,111,dc:110; dc:127; dc:118; dc:111; dc:117,4,1,0,0.25,0.20328729995526373
+3,What quantity is shared by all branches of a parallel circuit?,vector,dc,111,dc:110; dc:111; dc:127; dc:110; dc:139,2,1,0,0.5,0.024537299992516637
+4,How does Kirchhoff’s current law balance currents at a node?,hybrid,dc,115,dc:115; dc:215; dc:117; dc:127; dc:116,1,1,1,1.0,0.022300300013739616
+4,How does Kirchhoff’s current law balance currents at a node?,advanced,dc,115,dc:115; dc:215; dc:127; dc:117; dc:116,1,1,1,1.0,0.2244345999788493
+4,How does Kirchhoff’s current law balance currents at a node?,vector,dc,115,dc:115; dc:215; dc:117; dc:115; dc:115,1,1,1,1.0,0.04177670000353828
+5,What does Kirchhoff’s voltage law say about a closed loop?,hybrid,dc,82,dc:82; dc:115; dc:96; dc:230; dc:83,1,1,1,1.0,0.058698799984995276
+5,What does Kirchhoff’s voltage law say about a closed loop?,vector,dc,82,dc:82; dc:115; dc:96; semi:84; dc:230,1,1,1,1.0,0.018624799966346473
+5,What does Kirchhoff’s voltage law say about a closed loop?,advanced,dc,82,dc:82; dc:96; dc:115; semi:84; dc:88,1,1,1,1.0,0.23190270003397018
+6,How can a linear two-terminal DC network be replaced by a voltage source and resistance?,vector,dc,181,dc:197; dc:175; dc:198; dc:192; dc:170,0,0,0,0,0.032951900037005544
+6,How can a linear two-terminal DC network be replaced by a voltage source and resistance?,hybrid,dc,181,dc:197; dc:198; dc:175; dc:170; dc:136,0,0,0,0,0.033337000000756234
+6,How can a linear two-terminal DC network be replaced by a voltage source and resistance?,advanced,dc,181,dc:197; dc:175; dc:198; dc:192; dc:187,0,0,0,0,0.2412645000149496
+7,How is the RC charging time constant defined?,hybrid,dc,275,dc:278; dc:275; dc:276; dc:279; dc:312,2,1,0,0.5,0.021202300034929067
+7,How is the RC charging time constant defined?,advanced,dc,275,dc:275; dc:278; dc:276; semi:68; dc:279,1,1,1,1.0,0.22114400001009926
+7,How is the RC charging time constant defined?,vector,dc,275,dc:275; dc:278; dc:276; dc:276; dc:279,1,1,1,1.0,0.03481350000947714
+8,What is the formula for capacitor voltage during ideal RC charging?,hybrid,dc,276,dc:279; dc:272; dc:276; dc:275; dc:280,3,1,0,0.3333333333333333,0.023642999993171543
+8,What is the formula for capacitor voltage during ideal RC charging?,advanced,dc,276,dc:279; dc:276; dc:275; dc:272; dc:362,2,1,0,0.5,0.2393564999802038
+8,What is the formula for capacitor voltage during ideal RC charging?,vector,dc,276,dc:279; dc:272; dc:280; dc:276; dc:275,4,1,0,0.25,0.025697599980048835
+9,How do inductance and resistance determine the RL time constant?,hybrid,dc,308,dc:312; dc:313; dc:309; dc:308; dc:316,4,1,0,0.25,0.028775400016456842
+9,How do inductance and resistance determine the RL time constant?,advanced,dc,308,dc:313; dc:309; dc:312; dc:308; dc:311,4,1,0,0.25,0.23296400002436712
+9,How do inductance and resistance determine the RL time constant?,vector,dc,308,dc:313; dc:312; dc:313; dc:309; dc:308,5,1,0,0.2,0.0283462000079453
+10,How do donor and acceptor impurities create N-type and P-type semiconductor material?,hybrid,semi,24,semi:24; semi:25; semi:26; semi:29; semi:27,1,1,1,1.0,0.034793200029525906
+10,How do donor and acceptor impurities create N-type and P-type semiconductor material?,vector,semi,24,semi:24; semi:25; semi:26; semi:29; semi:25,1,1,1,1.0,0.016879400005564094
+10,How do donor and acceptor impurities create N-type and P-type semiconductor material?,advanced,semi,24,semi:24; semi:25; semi:26; semi:29; semi:27,1,1,1,1.0,0.19253309996565804
+11,What happens to the depletion region and current under forward and reverse bias?,vector,semi,"31,32",semi:32; semi:73; semi:92; semi:32; semi:267,1,1,1,1.0,0.02797569998074323
+11,What happens to the depletion region and current under forward and reverse bias?,hybrid,semi,"31,32",semi:32; semi:92; semi:267; semi:73; semi:31,1,1,1,1.0,0.037297200004104525
+11,What happens to the depletion region and current under forward and reverse bias?,advanced,semi,"31,32",semi:32; semi:267; semi:73; semi:327; semi:92,1,1,1,1.0,0.22755819995654747
+12,Why is a Zener diode operated in reverse breakdown?,advanced,semi,47,semi:56; semi:47; semi:111; semi:49; semi:78,2,1,0,0.5,0.219600000011269
+12,Why is a Zener diode operated in reverse breakdown?,hybrid,semi,47,semi:56; semi:47; semi:78; semi:49; semi:35,2,1,0,0.5,0.02789119997760281
+12,Why is a Zener diode operated in reverse breakdown?,vector,semi,47,semi:56; semi:78; semi:47; semi:49; semi:111,3,1,0,0.3333333333333333,0.017227300035301596
+13,How does a half-wave rectifier respond to positive and negative input half cycles?,vector,semi,64,semi:65; semi:233; semi:72; semi:86; semi:64,5,1,0,0.2,0.016077299951575696
+13,How does a half-wave rectifier respond to positive and negative input half cycles?,hybrid,semi,64,semi:65; semi:72; semi:86; semi:233; semi:64,5,1,0,0.2,0.0271492000319995
+13,How does a half-wave rectifier respond to positive and negative input half cycles?,advanced,semi,64,semi:65; semi:72; semi:233; semi:64; semi:86,4,1,0,0.25,0.2233358999947086
+14,How does full-wave rectification make use of the negative half cycle?,hybrid,semi,72,semi:72; semi:65; semi:64; semi:67; semi:86,1,1,1,1.0,0.037129800010006875
+14,How does full-wave rectification make use of the negative half cycle?,advanced,semi,72,semi:72; semi:65; semi:64; semi:86; semi:67,1,1,1,1.0,0.21955920004984364
+14,How does full-wave rectification make use of the negative half cycle?,vector,semi,72,semi:72; semi:65; semi:64; semi:67; semi:86,1,1,1,1.0,0.025923400011379272
+15,What do the intercepts of a BJT DC load line represent?,vector,semi,105,semi:104; semi:135; semi:112; semi:105; semi:159,4,1,0,0.25,0.01709620002657175
+15,What do the intercepts of a BJT DC load line represent?,hybrid,semi,105,semi:104; semi:135; semi:112; semi:159; semi:201,0,0,0,0,0.026874299976043403
+15,What do the intercepts of a BJT DC load line represent?,advanced,semi,105,semi:104; semi:135; semi:112; semi:105; semi:199,4,1,0,0.25,0.2596116000204347

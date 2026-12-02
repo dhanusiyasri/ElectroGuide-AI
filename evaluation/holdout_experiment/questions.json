@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "What distinguishes electrical power from energy, and what does one watt represent?",
+    "document_id": "dc",
+    "expected_pages": [
+      39
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What does electrical resistance measure and what is its unit?",
+    "document_id": "dc",
+    "expected_pages": [
+      47
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is the purpose of the third terminal on a potentiometer?",
+    "document_id": "dc",
+    "expected_pages": [
+      92
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Why can superposition be used to find currents but not directly to find power?",
+    "document_id": "dc",
+    "expected_pages": [
+      177
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How are the Norton equivalent current and resistance determined?",
+    "document_id": "dc",
+    "expected_pages": [
+      187
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How does nodal analysis use current balance to determine node voltages?",
+    "document_id": "dc",
+    "expected_pages": [
+      215
+    ]
+  },
+  {
+    "id": 7,
+    "question": "How are charge, voltage and capacitance related?",
+    "document_id": "dc",
+    "expected_pages": [
+      261
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How does the right-hand rule determine magnetic field direction around a wire?",
+    "document_id": "dc",
+    "expected_pages": [
+      295
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How does the second diode approximation differ from the ideal switch approximation?",
+    "document_id": "semi",
+    "expected_pages": [
+      39
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Why might a clipper circuit be used to protect another circuit?",
+    "document_id": "semi",
+    "expected_pages": [
+      80
+    ]
+  },
+  {
+    "id": 11,
+    "question": "How does a positive clamper shift an AC waveform?",
+    "document_id": "semi",
+    "expected_pages": [
+      83
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What circuit elements are used in the simplified Ebers-Moll model?",
+    "document_id": "semi",
+    "expected_pages": [
+      101
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Why can deliberately saturating a BJT reduce sensitivity to beta variations?",
+    "document_id": "semi",
+    "expected_pages": [
+      106
+    ]
+  },
+  {
+    "id": 14,
+    "question": "What are the gain and impedance characteristics of an emitter follower?",
+    "document_id": "semi",
+    "expected_pages": [
+      175
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How do fins on a transistor heat sink improve heat dissipation?",
+    "document_id": "semi",
+    "expected_pages": [
+      220
+    ]
+  }
+]

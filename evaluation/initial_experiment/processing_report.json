@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "document_id": "dc",
+      "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "title": "DC Electrical Circuit Analysis: A Practical Approach",
+      "version": "1.0.14",
+      "sha256": "02fd707ef19d58d56bda0e7d413dbcef12db68ef6752ce825b5b7a5a596da6e6",
+      "pages": 374,
+      "chunks": 723
+    },
+    {
+      "document_id": "semi",
+      "filename": "Fiore_Semiconductor_Devices.pdf",
+      "title": "Semiconductor Devices: Theory and Application, 2E",
+      "version": "2.0.10",
+      "sha256": "92b35dd15db40f508f4ba7507d82c78b5e976742c49d693186bd5270efa43c38",
+      "pages": 485,
+      "chunks": 853
+    }
+  ],
+  "total_pages": 859,
+  "total_chunks": 1576,
+  "indexed_pages": 831,
+  "unclassified_chunks": 1,
+  "chunk_words_min": 5,
+  "chunk_words_max": 220,
+  "chunk_words_mean": 157.29
+}

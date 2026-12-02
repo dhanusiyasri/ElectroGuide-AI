@@ -34,7 +34,7 @@ See [the full architecture diagram](docs/architecture.svg).
 ## Setup
 
 ```powershell
-git clone <your-repository-url> EDIO_Project
+git clone https://github.com/dhanusiyasri/ElectroGuide-AI.git EDIO_Project
 cd EDIO_Project
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
